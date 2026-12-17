@@ -10,8 +10,8 @@ https://github.com/engneeraziz997-hue
 
 للمشاريع المخصصة في استخراج البيانات ومعالجتها، يمكنك التواصل عبر Upwork أو LinkedIn:
 
-* Upwork: [https://www.upwork.com/freelancers/~01dbb4d47d167c2d43](https://www.upwork.com/freelancers/~01dbb4d47d167c2d43)
-* LinkedIn: [https://www.linkedin.com/in/zohaibbashir](https://www.linkedin.com/in/zohaibbashir)
+
+* LinkedIn: [https://www.linkedin.com/in/abdulaziz-alzomor-859022424](https://www.linkedin.com/in/abdulaziz-alzomor-859022424)
 
 ## جدول المحتويات
 
