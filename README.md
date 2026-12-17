@@ -49,12 +49,14 @@ https://github.com/engneeraziz997-hue
 
 ## التثبيت
 
+
 1. استنساخ المستودع والانتقال إلى مجلد المشروع:
+2. 
 git clone [https://github.com/engneeraziz997-hue/Google-Maps-Scrapper.git](https://github.com/engneeraziz997-hue/Google-Maps-Scrapper.git)
 cd google-maps-scraper
-2. تثبيت تبعيات بايثون:
+3. تثبيت تبعيات بايثون:
 pip install -r requirements.txt
-3. تثبيت متصفحات Playwright:
+4. تثبيت متصفحات Playwright:
 playwright install
 
 ## الاستخدام
@@ -82,7 +84,6 @@ python main.py -s "Turkish Restaurants in Toronto Canada" -t 20 -o toronto_turki
 * قد تتغير بنية DOM الخاصة بخرائط جوجل بمرور الوقت؛ في حال توقف أحد الحقول أو ازدادت الأخطاء، راجع محددات XPath داخل main.py.
 * يُنصح بتجنّب إرسال طلبات مكثفة خلال فترات قصيرة لتقليل احتمالية تقييد الوصول أو الحظر من جوجل.
 
--webscraping-activity-7093920891411062784-flEQ)
 
 ## الرخصة
 
