@@ -1,103 +1,102 @@
 # Google-Maps-Scrapper
-This Python script utilizes the Playwright library to perform web scraping and data extraction from Google Maps. It is particularly designed for obtaining information about businesses, including their name, address, website, phone number, reviews, and more.
 
-## Read Prerequistes
-Latest python was not used and is not suggested
+يعتمد هذا السكربت المكتوب بلغة بايثون على مكتبة **Playwright** لتنفيذ استخراج البيانات (Web Scraping) من خرائط جوجل. صُمم خصيصاً لجمع معلومات الأنشطة التجارية مثل الاسم، العنوان، الموقع الإلكتروني، رقم الهاتف، التقييمات والمراجعات، وغيرها.
 
-<br>
-To do a custom web scraping project you can find me on Upwork or on Linkedin<br><br>
+## تنبيه المتطلبات الأساسية
 
-<a href="https://www.upwork.com/freelancers/~01dbb4d47d167c2d43" target="_blank">
-<img src=https://img.shields.io/badge/Upwork-6FDA44?&style=for-the-badge&logo=medium&logoColor=white alt=medium style="margin-bottom: 5px;" />
-</a>
+لم يُختبر السكربت مع أحدث إصدارات بايثون ولا يُنصح باستخدامها معه.
 
-<a href="https://www.linkedin.com/in/zohaibbashir" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?&style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" style="margin-bottom: 5px;" />
-</a>
+للمشاريع المخصصة في استخراج البيانات، يمكنك التواصل عبر Upwork أو LinkedIn:
+
+## جدول المحتويات
+
+* [المتطلبات الأساسية](https://www.google.com/search?q=%23%D8%A7%D9%84%D9%85%D8%AA%D8%B7%D9%84%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A9)
+* [الفروع المتعددة](https://www.google.com/search?q=%23%D8%A7%D9%84%D9%81%D8%B1%D9%88%D8%B9-%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D8%AF%D8%AF%D8%A9)
+* [الميزات الرئيسية](https://www.google.com/search?q=%23%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9)
+* [التثبيت](https://www.google.com/search?q=%23%D8%A7%D9%84%D8%AA%D8%AB%D8%A8%D9%8A%D8%AA)
+* [الاستخدام](https://www.google.com/search?q=%23%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85)
+* [مثال](https://www.google.com/search?q=%23%D9%85%D8%AB%D8%A7%D9%84)
+* [ملاحظات](https://www.google.com/search?q=%23%D9%85%D9%84%D8%A7%D8%AD%D8%B8%D8%A7%D8%AA)
+* [الرخصة](https://www.google.com/search?q=%23%D8%A7%D9%84%D8%B1%D8%AE%D8%B5%D8%A9)
+
+## المتطلبات الأساسية
+
+* **Python 3.8 أو 3.9** (قد لا تتوافق الإصدارات Python 3.10+ مع بعض التبعيات المحددة في المستودع).
+* تثبيت متصفح **Google Chrome** أو **Chromium** لاستخدامه مع Playwright.
+
+## الفروع المتعددة
+
+يحتوي المستودع حالياً على 3 فروع (Branches):
+
+* **Main**: الفرع الرئيسي الموصى به.
+* **Latest Libraries**: فرع متوافق مع أحدث المكتبات ولكنه قد يسبب بعض المشكلات (يُفضّل استخدام فرع Main).
+* **Linux**: دعم خاص بنظام Linux في حال عدم عمل فرع Main بالشكل المطلوب.
+
+## الميزات الرئيسية
+
+* **استخراج البيانات:** جمع بيانات الأنشطة التجارية من نتائج خرائط جوجل مثل الاسم، العنوان، الموقع الإلكتروني، وبيانات التواصل.
+* **تحليل المراجعات:** استخراج عدد المراجعات ومتوسط التقييمات لتقييم سمعة النشاط التجاري عبر الإنترنت.
+* **تحديد أنواع الخدمات:** الكشف عما إذا كان النشاط يوفر التسوق داخل المتجر، أو الاستلام من المتجر، أو التوصيل.
+* **ساعات العمل:** استخراج مواعيد وأوقات تشغيل النشاط التجاري.
+* **استخراج النبذة التعريفية:** جلب الوصف أو المعلومات التمهيدية عن النشاط التجاري عند توفرها.
+* **تنظيف البيانات:** تنقية البيانات وتنظيمها وإزالة الأعمدة الزائدة أو غير الضرورية.
+* **التصدير إلى CSV:** حفظ البيانات المنظفة في ملف CSV لتسهيل تحليلها أو ربطها بأدوات أخرى.
+
+## التثبيت
+
+1. استنساخ المستودع والانتقال إلى مجلد المشروع:
+```bash
+git clone https://github.com/zohaibbashir/Google-Maps-Scrapper.git
+cd google-maps-scraper
+
+```
 
 
-## Table of Contents
-- [Prerequisites](#prerequisites)
-- [Multiple Branches](#multiple-branches)
-- [Key Features](#key-features)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Example](#example)
-- [Notes](#notes)
-- [Video Example](#video-example)
+2. تثبيت تبعيات بايثون:
+```bash
+pip install -r requirements.txt
 
-## Prerequisites
-- Python 3.8 or 3.9 (Python 3.10+ may not be compatible with some dependencies)
-- Google Chrome or Chromium browser installed (for Playwright)
-
-## Multiple Branches
-The repo currently has 3 branches
-- Main
-- Latest Libraries (The one that works with latest libraries, can cause issues. Prefer Main)
-- Linux ( Linux Support if main branch does not work correctly)
+```
 
 
-## Key Features
-- Data Scraping: The script scrapes data from Google Maps listings, extracting valuable information about businesses, such as their name, address, website, and contact details.
+3. تثبيت متصفحات Playwright:
+```bash
+playwright install
 
-- Review Analysis: It extracts review counts and average ratings, providing insights into businesses' online reputation.
+```
 
-- Business Type Detection: The script identifies whether a business offers in-store shopping, in-store pickup, or delivery services.
 
-- Operating Hours: It extracts information about the business's operating hours.
 
-- Introduction Extraction: The script also scrapes introductory information about the businesses when available.
+## الاستخدام
 
-- Data Cleansing: It cleanses and organizes the scraped data, removing redundant or unnecessary columns.
-
-- CSV Export: The cleaned data is exported to a CSV file for further analysis or integration with other tools.
-
-## Installation
-
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/zohaibbashir/Google-Maps-Scrapper.git
-   cd google-maps-scraper
-   ```
-2. Install Python dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. Install Playwright browsers:
-   ```bash
-   playwright install
-   ```
-
-## Usage
-
-Run the script with your desired search term and number of results:
+شغّل السكربت مع تحديد عبارة البحث وعدد النتائج المطلوبة:
 
 ```bash
 python main.py -s "Turkish Restaurants in Toronto Canada" -t 20
+
 ```
 
-- `-s` or `--search`: Search query for Google Maps (default: "turkish stores in toronto Canada")
-- `-t` or `--total`: Number of results to scrape (default: 1)
-- `-o` or `--output`: Output CSV file path (default: result.csv)
-- `--append`: Append results to the output file instead of overwriting (default: off)
+* `-s` أو `--search`: عبارة البحث في خرائط جوجل (الافتراضي: `"turkish stores in toronto Canada"`).
+* `-t` أو `--total`: عدد النتائج المطلوب استخراجها (الافتراضي: `1`).
+* `-o` أو `--output`: مسار ملف CSV الناتج (الافتراضي: `result.csv`).
+* `--append`: إلحاق النتائج الجديدة بملف الإخراج الحالي بدلاً من الكتابة فوقه (الافتراضي: معطّل).
 
-## Example
+## مثال
 
-Append new results to an existing CSV file:
+إلحاق نتائج جديدة بملف CSV موجود مسبقاً:
+
 ```bash
 python main.py -s "Turkish Restaurants in Toronto Canada" -t 20 -o toronto_turkish_restaurants.csv --append
+
 ```
 
-The script will launch a browser, perform the search, and start scraping information. Progress will be displayed in the terminal, and results will be saved to the specified CSV file. If `--append` is used, new results will be added to the end of the file without removing previous data.
+سيقوم السكربت بتشغيل نافذة المتصفح، وإجراء البحث، والبدء في استخراج البيانات. ستظهر مراحل التقدم في الطرفية (Terminal)، وسيتم حفظ النتائج في ملف CSV المحدد. عند استخدام الخيار `--append`، تُضاف السجلات الجديدة إلى نهاية الملف دون حذف البيانات السابقة.
 
-## Notes
-- The script opens a visible browser window (not headless) for scraping.
-- Google Maps DOM may change, which can break the script. If you encounter issues, update the XPaths in `main.py`.
-- Avoid running too many scrapes in a short period to prevent being blocked by Google.
+## ملاحظات
 
-## Video Example
+* يفتح السكربت نافذة متصفح مرئية (غير مخفية / `headless=False`) أثناء عملية الاستخراج.
+* قد تتغير بنية DOM في خرائط جوجل من وقت لآخر مما قد يؤثر على عمل السكربت؛ في حال حدوث ذلك، يُنصح بتحديث محددات XPath داخل ملف `main.py`.
+* تجنّب تشغيل عدد كبير من عمليات الاستخراج خلال فترة قصيرة لتقليل احتمالية الحظر من قِبل جوجل.
 
-https://www.linkedin.com/posts/zohaibbashir_python-data-webscraping-activity-7093920891411062784-flEQ
-
-## License
+##
 MIT
