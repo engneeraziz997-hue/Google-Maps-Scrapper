@@ -106,12 +106,3 @@ python main.py -s "Turkish Restaurants in Toronto Canada" -t 20 -o toronto_turki
 
 هذا المشروع مرخّص بموجب رخصة [MIT](https://www.google.com/search?q=LICENSE).
 EOF
-
-```
-
-وإذا أردت رفعه مباشرة إلى GitHub بعد إنشائه، نفّذ هذا الأمر في نفس المجلد:
-
-```bash
-git add README.md && git commit -m "Update README.md" && git push
-
-```
